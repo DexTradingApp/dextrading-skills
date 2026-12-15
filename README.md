@@ -1,4 +1,4 @@
-# DexTrading: copy trading and smart-money skills for AI agents
+# DexTrading: copy trading, smart-money and narratives skills for AI agents
 
 Official DexTrading repository for AI agents and developers. DexTrading (https://dextrading.com) is an on-chain
 analytics and copy trading platform for DEX traders, live on **BNB Smart Chain (BSC, chain ID 56)**, Solana, Base and
@@ -11,8 +11,11 @@ This repository holds:
   proven wallets agree, find traders worth copying, check or compare wallets and see what smart money is buying;
 - [`skills/dextrading-perps-copy-trading/SKILL.md`](skills/dextrading-perps-copy-trading/SKILL.md): an Agent Skill for
   copying Hyperliquid and Aster futures traders, one trader or a copy group, with your own AI agent;
-- [`.claude-plugin/plugin.json`](.claude-plugin/plugin.json): the Claude plugin (both skills plus the DexTrading MCP
-  server); [`.cursor-plugin/plugin.json`](.cursor-plugin/plugin.json): the same for Cursor;
+- [`skills/dextrading-solana-narratives/SKILL.md`](skills/dextrading-solana-narratives/SKILL.md): an Agent Skill for
+  Solana meme coin narratives, the Solana trenches (new coins from the last 24 hours) and the story behind any coin:
+  its narrative, why it trends with the news source, the coins named like it and the proven wallets that bought it;
+- [`.claude-plugin/plugin.json`](.claude-plugin/plugin.json): the Claude plugin (the three skills plus the DexTrading
+  MCP server); [`.cursor-plugin/plugin.json`](.cursor-plugin/plugin.json): the same for Cursor;
 - [`mcp.json`](mcp.json): the client config for DexTrading's free, read-only remote MCP server;
 - [`bnbconfig.json`](bnbconfig.json): BNB Smart Chain network settings (chain ID 56, RPC, explorer) and DexTrading's BNB
   Chain pages;
@@ -41,7 +44,7 @@ Cursor, VS Code and other clients: copy [`mcp.json`](mcp.json). Set-up for each 
 npx skills add DexTradingApp/dextrading-skills
 ```
 
-or copy `skills/dextrading-copy-trading/` into your agent's skills folder.
+or copy a folder from `skills/` (such as `skills/dextrading-copy-trading/`) into your agent's skills folder.
 
 ### BNB Chain example
 
@@ -108,6 +111,11 @@ each account's own copy wallet. Its one contract is the DexTrading Pro pass NFT 
   only the arguments shown in the skills (a chain name, a period, a trading style, wallet addresses the user gives).
 - The Hyperliquid and Aster skill reads DexTrading's public pages https://dextrading.com/copy-trade/hyperliquid,
   https://dextrading.com/copy-trade/aster and https://dextrading.com/llms.txt with the client's own web fetch.
+- The narratives skill reads DexTrading's public pages https://dextrading.com/llms.txt,
+  https://dextrading.com/narratives/solana (and the other networks' and themes' narratives pages),
+  https://dextrading.com/hot-narratives/solana, https://dextrading.com/trenches and a coin's page
+  https://dextrading.com/tokens/solana/{contract address} with the client's own web fetch, with the filters in the
+  skill; it sends nothing else.
 - Nothing trades, signs or moves money. Copy links open DexTrading's copy form; nothing happens until the user confirms
   there. Privacy policy: https://dextrading.com/privacy-policy
 
