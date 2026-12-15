@@ -6,9 +6,13 @@ Robinhood Chain, with wallet rankings and smart-money data also on Ethereum, Arb
 
 This repository holds:
 
-- [`skills/dextrading-copy-trading/SKILL.md`](skills/dextrading-copy-trading/SKILL.md): an Agent Skill that lets Claude,
-  ChatGPT, Cursor and other agents answer "who should I copy?", "is this wallet worth copying?" and "what is smart money
-  buying?" with DexTrading's data;
+- [`skills/dextrading-copy-trading/SKILL.md`](skills/dextrading-copy-trading/SKILL.md): an Agent Skill for
+  group copy trading on Solana, BNB Chain, Base and Robinhood Chain: build a copy group that buys only when several
+  proven wallets agree, find traders worth copying, check or compare wallets and see what smart money is buying;
+- [`skills/dextrading-perps-copy-trading/SKILL.md`](skills/dextrading-perps-copy-trading/SKILL.md): an Agent Skill for
+  copying Hyperliquid and Aster futures traders, one trader or a copy group, with your own AI agent;
+- [`.claude-plugin/plugin.json`](.claude-plugin/plugin.json): the Claude plugin (both skills plus the DexTrading MCP
+  server); [`.cursor-plugin/plugin.json`](.cursor-plugin/plugin.json): the same for Cursor;
 - [`mcp.json`](mcp.json): the client config for DexTrading's free, read-only remote MCP server;
 - [`bnbconfig.json`](bnbconfig.json): BNB Smart Chain network settings (chain ID 56, RPC, explorer) and DexTrading's BNB
   Chain pages;
@@ -34,7 +38,7 @@ Cursor, VS Code and other clients: copy [`mcp.json`](mcp.json). Set-up for each 
 ### Agent Skill
 
 ```bash
-npx skills add harrywalkr/dextrading-skills
+npx skills add DexTradingApp/dextrading-skills
 ```
 
 or copy `skills/dextrading-copy-trading/` into your agent's skills folder.
@@ -96,6 +100,17 @@ each account's own copy wallet. Its one contract is the DexTrading Pro pass NFT 
 - **Telegram**: copy trading as a Telegram mini app from [@Dextradingwalletbot](https://t.me/Dextradingwalletbot).
 - 22 languages.
 
+## What the plugin runs, sends and fetches
+
+- The plugin runs no scripts and installs nothing: the skills are instructions only. `examples/` holds one optional
+  example for developers (read-only calls to the MCP server and a public BNB Chain RPC); the plugin never runs it.
+- It connects one remote MCP server, `https://dextrading.com/api/mcp` (read-only, no sign-in, no key). Tool calls send
+  only the arguments shown in the skills (a chain name, a period, a trading style, wallet addresses the user gives).
+- The Hyperliquid and Aster skill reads DexTrading's public pages https://dextrading.com/copy-trade/hyperliquid,
+  https://dextrading.com/copy-trade/aster and https://dextrading.com/llms.txt with the client's own web fetch.
+- Nothing trades, signs or moves money. Copy links open DexTrading's copy form; nothing happens until the user confirms
+  there. Privacy policy: https://dextrading.com/privacy-policy
+
 ## Links
 
 - Website: https://dextrading.com
@@ -104,6 +119,9 @@ each account's own copy wallet. Its one contract is the DexTrading Pro pass NFT 
 - Telegram: https://t.me/dextrading
 
 Data are past results, not financial advice. Copied trades can lose money.
+
+Not personal investment advice: answers are the same for every user and made without knowing anyone's finances, goals
+or risk. DexTrading is not paid to promote any coin or trader and holds no positions in what it covers.
 
 ## License
 
