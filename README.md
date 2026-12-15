@@ -19,8 +19,9 @@ This repository holds:
 - [`mcp.json`](mcp.json): the client config for DexTrading's free, read-only remote MCP server;
 - [`bnbconfig.json`](bnbconfig.json): BNB Smart Chain network settings (chain ID 56, RPC, explorer) and DexTrading's BNB
   Chain pages;
-- [`examples/bnb-chain-smart-money.mjs`](examples/bnb-chain-smart-money.mjs): a runnable example that checks the RPC is
-  BNB Smart Chain, asks DexTrading what proven wallets are buying on BSC, and reads each top buyer's BNB balance.
+- [`examples/bnb-chain-smart-money.md`](examples/bnb-chain-smart-money.md): a runnable example (save its code as a `.mjs`
+  file) that checks the RPC is BNB Smart Chain, asks DexTrading what proven wallets are buying on BSC, and reads each
+  top buyer's BNB balance.
 
 ## Quick start
 
@@ -48,7 +49,8 @@ or copy a folder from `skills/` (such as `skills/dextrading-copy-trading/`) into
 
 ### BNB Chain example
 
-Node 18 or newer, no dependencies:
+Node 18 or newer, no dependencies. Save the code in [`examples/bnb-chain-smart-money.md`](examples/bnb-chain-smart-money.md)
+as `examples/bnb-chain-smart-money.mjs`, then:
 
 ```bash
 node examples/bnb-chain-smart-money.mjs 5
@@ -106,7 +108,8 @@ each account's own copy wallet. Its one contract is the DexTrading Pro pass NFT 
 ## What the plugin runs, sends and fetches
 
 - The plugin runs no scripts and installs nothing: the skills are instructions only. `examples/` holds one optional
-  example for developers (read-only calls to the MCP server and a public BNB Chain RPC); the plugin never runs it.
+  example for developers, as a Markdown page (read-only calls to the MCP server and a public BNB Chain RPC); the plugin
+  never runs it.
 - It connects one remote MCP server, `https://dextrading.com/api/mcp` (read-only, no sign-in, no key). Tool calls send
   only the arguments shown in the skills (a chain name, a period, a trading style, wallet addresses the user gives).
 - The Hyperliquid and Aster skill reads DexTrading's public pages https://dextrading.com/copy-trade/hyperliquid,
