@@ -1,0 +1,20 @@
+{
+  "name": "dextrading",
+  "version": "1.1.0",
+  "description": "Group copy trading for AI agents: copy groups of proven on-chain traders on Solana, BNB Chain, Base and Robinhood Chain, and of Hyperliquid and Aster futures traders, with DexTrading's free read-only MCP server. Not personal investment advice.",
+  "author": {
+    "name": "DexTrading",
+    "email": "info@dextrading.com",
+    "url": "https://dextrading.com"
+  },
+  "homepage": "https://dextrading.com/mcp",
+  "repository": "https://github.com/DexTradingApp/dextrading-skills",
+  "license": "MIT",
+  "keywords": ["copy-trading", "group-copy-trading", "solana", "smart-money", "hyperliquid", "aster", "mcp", "crypto"],
+  "mcpServers": {
+    "dextrading": {
+      "type": "http",
+      "url": "https://dextrading.com/api/mcp"
+    }
+  }
+}
