@@ -65,6 +65,8 @@ node examples/bnb-chain-smart-money.mjs 5
 | `compare_traders` | 2 to 5 wallets side by side and the coins they bought in common | same as above |
 | `build_copy_squad` | A group of traders copied as one, buying only when several agree | solana, bsc, base, robinhood |
 | `smart_money_buying_now` | The coins proven wallets are buying now, with dollars in and out and top buyers | solana, eth, bsc, base, arbitrum, optimism, robinhood |
+| `narratives_now` | The meme coin narratives leading a chain now, why each coin trends, and the narratives that started in the last 24 hours | solana, bsc, base, eth, robinhood |
+| `narrative_traders_to_copy` | The proven wallets buying one narrative's coins, each with a copy link, and a copy group of them | solana, bsc, base, robinhood |
 
 All tools are read-only. Copy links open DexTrading's copy form filled in; nothing trades until the user confirms there
 and funds a copy wallet.
@@ -111,10 +113,12 @@ each account's own copy wallet. Its one contract is the DexTrading Pro pass NFT 
   example for developers, as a Markdown page (read-only calls to the MCP server and a public BNB Chain RPC); the plugin
   never runs it.
 - It connects one remote MCP server, `https://dextrading.com/api/mcp` (read-only, no sign-in, no key). Tool calls send
-  only the arguments shown in the skills (a chain name, a period, a trading style, wallet addresses the user gives).
+  only the arguments shown in the skills (a chain name, a period, a trading style, a narrative's name, wallet addresses the
+  user gives).
 - The Hyperliquid and Aster skill reads DexTrading's public pages https://dextrading.com/copy-trade/hyperliquid,
   https://dextrading.com/copy-trade/aster and https://dextrading.com/llms.txt with the client's own web fetch.
-- The narratives skill reads DexTrading's public pages https://dextrading.com/llms.txt,
+- The narratives skill calls the MCP server's `narratives_now` and `narrative_traders_to_copy` when it is connected,
+  and otherwise reads DexTrading's public pages https://dextrading.com/llms.txt,
   https://dextrading.com/narratives/solana (and the other networks' and themes' narratives pages),
   https://dextrading.com/hot-narratives/solana, https://dextrading.com/trenches and a coin's page
   https://dextrading.com/tokens/solana/{contract address} with the client's own web fetch, with the filters in the
