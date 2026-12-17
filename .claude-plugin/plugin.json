@@ -1,8 +1,8 @@
 {
   "name": "dextrading",
   "displayName": "DexTrading",
-  "version": "1.2.2",
-  "description": "Group copy trading for AI agents: copy groups of proven on-chain traders on Solana, BNB Chain, Base and Robinhood Chain, and of Hyperliquid and Aster futures traders, with DexTrading's free read-only MCP server, plus Solana meme coin narratives, the trenches and the story behind any coin. Not personal investment advice.",
+  "version": "1.2.3",
+  "description": "Group copy trading for AI agents: copy groups of proven on-chain traders on Solana, BNB Chain, Base and Robinhood Chain, and of Hyperliquid and Aster futures traders, with DexTrading's free read-only MCP server, plus Solana meme coin narratives and the proven wallets to copy in each, the trenches and the story behind any coin. Not personal investment advice.",
   "author": {
     "name": "DexTrading",
     "email": "info@dextrading.com",
