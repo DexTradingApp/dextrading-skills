@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "dextrading": {
+      "serverUrl": "https://dextrading.com/api/mcp"
+    }
+  }
+}
