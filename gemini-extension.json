@@ -1,0 +1,10 @@
+{
+  "name": "dextrading",
+  "version": "1.2.3",
+  "description": "DexTrading's free, read-only MCP server and skills: on-chain traders to copy on Solana, BNB Chain, Base and Robinhood Chain, wallet report cards, smart money buys and meme coin narratives.",
+  "mcpServers": {
+    "dextrading": {
+      "httpUrl": "https://dextrading.com/api/mcp"
+    }
+  }
+}
