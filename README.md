@@ -16,6 +16,10 @@ This repository holds:
   its narrative, why it trends with the news source, the coins named like it and the proven wallets that bought it;
 - [`.claude-plugin/plugin.json`](.claude-plugin/plugin.json): the Claude plugin (the three skills plus the DexTrading
   MCP server); [`.cursor-plugin/plugin.json`](.cursor-plugin/plugin.json): the same for Cursor;
+- [`.antigravity-plugin/plugin.json`](.antigravity-plugin/plugin.json): the same plugin for Google Antigravity (with
+  [`mcp_config.json`](mcp_config.json) and [`assets/logo.svg`](assets/logo.svg));
+  [`gemini-extension.json`](gemini-extension.json): the Gemini CLI extension (the MCP server; the three skills load from
+  `skills/`);
 - [`mcp.json`](mcp.json): the client config for DexTrading's free, read-only remote MCP server;
 - [`bnbconfig.json`](bnbconfig.json): BNB Smart Chain network settings (chain ID 56, RPC, explorer) and DexTrading's BNB
   Chain pages;
@@ -35,6 +39,12 @@ Claude Code:
 
 ```bash
 claude mcp add --transport http dextrading https://dextrading.com/api/mcp
+```
+
+Gemini CLI (the MCP server and the three skills):
+
+```bash
+gemini extensions install https://github.com/DexTradingApp/dextrading-skills
 ```
 
 Cursor, VS Code and other clients: copy [`mcp.json`](mcp.json). Set-up for each client: https://dextrading.com/mcp
