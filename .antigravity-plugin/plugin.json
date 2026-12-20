@@ -1,0 +1,32 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "dextrading",
+  "displayName": "DexTrading",
+  "version": "1.2.3",
+  "description": "Find on-chain traders to copy on Solana, BNB Chain and Base: wallet report cards, smart money buys and meme coin narratives. Free, read-only MCP.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Which Solana traders are worth copying right now, and why?",
+    "Which meme coin narratives lead Solana right now, and which proven wallets are buying them?",
+    "What are proven wallets buying on BNB Chain right now?"
+  ],
+  "author": {
+    "name": "DexTrading",
+    "url": "https://dextrading.com"
+  },
+  "homepage": "https://dextrading.com/mcp",
+  "repository": "https://github.com/DexTradingApp/dextrading-skills",
+  "license": "MIT",
+  "keywords": [
+    "copy-trading",
+    "smart-money",
+    "solana",
+    "bnb-chain",
+    "base",
+    "memecoins",
+    "narratives",
+    "onchain-analytics",
+    "wallet-tracker",
+    "crypto"
+  ]
+}
