@@ -5,7 +5,7 @@ people copy them, one wallet or a copy group that buys a coin only when several 
 Claude DexTrading's free, read-only connector and three skills, so it can answer who is worth copying, what a wallet is
 really like, what proven wallets are buying and which meme coin narratives lead a chain right now.
 
-This branch holds the Claude plugin only. Everything else, with set-up for other assistants, is on the
+This branch holds the Claude plugin only. Everything for other assistants is on the
 [main branch](https://github.com/DexTradingApp/dextrading-skills).
 
 ## What it adds
@@ -36,9 +36,9 @@ The connector has seven tools. All of them only read:
 - "Build me a copy group that buys only when several traders agree."
 - "Which meme coin narratives lead Solana right now, and which proven wallets are buying them?"
 
-## What it runs and sends
+## What it sends
 
-The plugin runs no scripts and installs nothing: the skills are written instructions only. Tool calls send only a chain
+The plugin holds no programs: the skills are written instructions only. Tool calls send only a chain
 name, a period, a trading style, a narrative's name or the wallet addresses you give. The Hyperliquid and Aster skill and
 the narratives skill also read DexTrading's public pages with Claude's own web fetch. No account is needed. Nothing
 trades, signs or moves money: copy links open DexTrading's copy form, and nothing happens until you confirm there and
@@ -46,7 +46,7 @@ fund a copy wallet yourself. Each copied coin trade then costs 2%.
 
 ## Links
 
-- Set-up and documentation: https://dextrading.com/mcp
+- Documentation: https://dextrading.com/mcp
 - Website: https://dextrading.com
 - Support: https://dextrading.com/contact
 - Privacy policy: https://dextrading.com/privacy-policy
