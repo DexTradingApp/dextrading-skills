@@ -61,12 +61,10 @@ rankings and smart-money buys also cover Ethereum, Arbitrum and Optimism.
 
 ## If the connector isn't available
 
-Call the same server over HTTP (it is public and read-only):
+Say so, and read DexTrading's public pages instead (web fetch). They give dated answers:
 
-```bash
-curl -s https://dextrading.com/api/mcp \
-  -H 'content-type: application/json' -H 'accept: application/json, text/event-stream' \
-  -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"build_copy_squad","arguments":{"chain":"solana"}}}'
-```
+- The traders to copy now, by chain: https://dextrading.com/copy-trade
+- The traders ranked by profit: https://dextrading.com/top-traders
+- A short overview of everything: https://dextrading.com/llms.txt
 
-The answer's `result.content[0].text` is JSON.
+If you can't open web pages, give these links. Never invent traders or numbers.
